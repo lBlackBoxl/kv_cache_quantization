@@ -1,0 +1,3 @@
+﻿method,data_bytes,quant_scale_bytes,smooth_scale_count,smooth_scale_bytes,total_bytes,compression_vs_fp32,compression_vs_fp16,attention_weights_MSE,attention_output_MSE,data_read_bytes,metadata_read_bytes,total_read_bytes,fp16_read_bytes,traffic_compression_vs_fp16
+symmetric,32768,8,0,0,32776,3.9990236758603857,1.9995118379301928,2.426832259357824e-08,7.95707706391869e-06,4210688,8,4210696,8421376,1.9999962001531337
+smoothquant,32768,8,128,512,33288,3.9375150204277816,1.9687575102138908,2.094325840190551e-08,6.20989156935088e-06,4210688,520,4211208,8421376,1.9997530399828267
